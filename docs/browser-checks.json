@@ -1,0 +1,9 @@
+{
+  "desktop": "Homepage visually inspected in browser",
+  "responsive": "Mobile (390px frame, 375px content viewport) and tablet (768px frame) visually inspected",
+  "mobile_navigation": "Expanded mobile Services menu and navigated to Interior Painting; no horizontal overflow on home or service page",
+  "quote": "Required fields completed; UK postcode normalised; review message and encoded WhatsApp recipient URL verified; no message sent",
+  "prefill": "Wallpaper-removal alias and Manor Park query preselection verified",
+  "gallery": "Exterior filter hides other categories",
+  "limitations": "No live domain deployment, Google indexing, real customer contact or Google performance audit performed"
+}

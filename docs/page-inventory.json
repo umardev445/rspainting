@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "",
+    "url": "https://rspainting.uk/",
+    "title": "Painters & Decorators in East London | RS Painting",
+    "description": "RS Painting & Decorating serves East Ham, Ilford, Stratford and East London. Interior and exterior painting and home improvements. Request a free quote.",
+    "index": true
+  },
+  {
+    "slug": "interior-painting",
+    "url": "https://rspainting.uk/interior-painting/",
+    "title": "Interior Painting East London | RS Painting",
+    "description": "Interior Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "exterior-painting",
+    "url": "https://rspainting.uk/exterior-painting/",
+    "title": "Exterior Painting East London | RS Painting",
+    "description": "Exterior Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "house-painting",
+    "url": "https://rspainting.uk/house-painting/",
+    "title": "House Painting East London | RS Painting",
+    "description": "House Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "commercial-painting",
+    "url": "https://rspainting.uk/commercial-painting/",
+    "title": "Commercial Painting East London | RS Painting",
+    "description": "Commercial Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "residential-painting",
+    "url": "https://rspainting.uk/residential-painting/",
+    "title": "Residential Painting East London | RS Painting",
+    "description": "Residential Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "wall-ceiling-painting",
+    "url": "https://rspainting.uk/wall-ceiling-painting/",
+    "title": "Wall & Ceiling Painting East London | RS Painting",
+    "description": "Wall & Ceiling Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "wallpaper-installation",
+    "url": "https://rspainting.uk/wallpaper-installation/",
+    "title": "Wallpaper Installation & Removal East London | RS Painting",
+    "description": "Wallpaper Installation & Removal in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "door-window-painting",
+    "url": "https://rspainting.uk/door-window-painting/",
+    "title": "Door & Window Painting East London | RS Painting",
+    "description": "Door & Window Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "fence-painting",
+    "url": "https://rspainting.uk/fence-painting/",
+    "title": "Fence Painting East London | RS Painting",
+    "description": "Fence Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "office-painting",
+    "url": "https://rspainting.uk/office-painting/",
+    "title": "Office Painting East London | RS Painting",
+    "description": "Office Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "kitchen-bathroom-painting",
+    "url": "https://rspainting.uk/kitchen-bathroom-painting/",
+    "title": "Kitchen & Bathroom Painting East London | RS Painting",
+    "description": "Kitchen & Bathroom Painting in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "paint-preparation-repair",
+    "url": "https://rspainting.uk/paint-preparation-repair/",
+    "title": "Paint Preparation & Repair East London | RS Painting",
+    "description": "Paint Preparation & Repair in East London. Discuss preparation, surfaces, access and finishes with RS Painting & Decorating. Call 07438 218838 for a free quote.",
+    "index": true
+  },
+  {
+    "slug": "east-ham",
+    "url": "https://rspainting.uk/east-ham/",
+    "title": "Painters & Decorators East Ham | RS Painting",
+    "description": "Painting and decorating in East Ham. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "ilford",
+    "url": "https://rspainting.uk/ilford/",
+    "title": "Painters & Decorators Ilford | RS Painting",
+    "description": "Painting and decorating in Ilford. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "stratford",
+    "url": "https://rspainting.uk/stratford/",
+    "title": "Painters & Decorators Stratford | RS Painting",
+    "description": "Painting and decorating in Stratford. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "beckton",
+    "url": "https://rspainting.uk/beckton/",
+    "title": "Painters & Decorators Beckton | RS Painting",
+    "description": "Painting and decorating in Beckton. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "manor-park",
+    "url": "https://rspainting.uk/manor-park/",
+    "title": "Painters & Decorators Manor Park | RS Painting",
+    "description": "Painting and decorating in Manor Park. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "dagenham",
+    "url": "https://rspainting.uk/dagenham/",
+    "title": "Painters & Decorators Dagenham | RS Painting",
+    "description": "Painting and decorating in Dagenham. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "east-london",
+    "url": "https://rspainting.uk/east-london/",
+    "title": "Painters & Decorators East London | RS Painting",
+    "description": "Painting and decorating in East London. Explore services, quote preparation and coverage with RS Painting & Decorating. Call 07438 218838.",
+    "index": true
+  },
+  {
+    "slug": "about-us",
+    "url": "https://rspainting.uk/about-us/",
+    "title": "About RS Painting & Decorating | East London",
+    "description": "Meet RS Painting & Decorating, serving East London with painting and home improvements. Learn how to prepare a clear brief and discuss your project.",
+    "index": true
+  },
+  {
+    "slug": "contact-us",
+    "url": "https://rspainting.uk/contact-us/",
+    "title": "Contact RS Painting & Decorating | 07438 218838",
+    "description": "Contact RS Painting & Decorating on 07438 218838 or WhatsApp. Share your postcode and project photos for painting and home improvements in East London.",
+    "index": true
+  },
+  {
+    "slug": "get-a-free-quote",
+    "url": "https://rspainting.uk/get-a-free-quote/",
+    "title": "Get a Free Painting Quote | RS Painting East London",
+    "description": "Request a free painting and decorating quote. Prepare your postcode, service and project details, then review and send your enquiry to RS Painting on WhatsApp.",
+    "index": true
+  },
+  {
+    "slug": "gallery",
+    "url": "https://rspainting.uk/gallery/",
+    "title": "Gallery & Decorating Inspiration | RS Painting",
+    "description": "Explore clearly labelled interior, exterior and kitchen decorating inspiration. Real RS Painting & Decorating project photographs will be added when available.",
+    "index": false
+  },
+  {
+    "slug": "customer-reviews",
+    "url": "https://rspainting.uk/customer-reviews/",
+    "title": "Customer Reviews | RS Painting & Decorating",
+    "description": "Read about customer feedback at RS Painting & Decorating. Genuine project reviews will be added with permission; no reviews have been published here yet.",
+    "index": false
+  },
+  {
+    "slug": "privacy",
+    "url": "https://rspainting.uk/privacy/",
+    "title": "Privacy & Website Information | RS Painting",
+    "description": "How the RS Painting website quote form and WhatsApp enquiries handle your details, plus information about cookies, hosting and illustrative images.",
+    "index": false
+  }
+]
