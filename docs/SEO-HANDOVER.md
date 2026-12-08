@@ -18,7 +18,7 @@ Structured data uses Organization, WebSite, WebPage, BreadcrumbList and Service.
 2. Inspect the homepage and a service page once Google can access the deployed site. Monitor indexing and search queries; improve pages using actual customer questions.
 3. Add the business's genuine project photos with permission and captions explaining the actual work and service area. Keep AI inspiration distinct from job evidence.
 4. Publish real reviews only with permission. Do not add self-serving star-rating schema or fabricated testimonials.
-5. Confirm actual services, business email, business information and the real contact number with the owner. If there is a genuine business profile or public address, use consistent information.
+5. Confirm actual services and any further business information with the owner. The supplied business email is now included: Rashidshaheen.iop@gmail.com. If there is a genuine business profile or public address, use consistent information.
 6. Once substantial genuine content exists on gallery and reviews, change their `noindex=True` settings in `tools/build.py`, rebuild and resubmit the updated sitemap. Do not merely remove the tag from an empty review page.
 
 ## Practical limits

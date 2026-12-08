@@ -1,6 +1,6 @@
 # Image notes
 
-The three photographic assets were generated using the built-in image generation tool for this website. They are AI-generated illustrative decorating inspiration, not real customer projects. The homepage and service heroes display illustrative captions; the gallery explains the distinction explicitly.
+The three decorating inspiration assets were generated using the built-in image generation tool for this website. They are AI-generated illustrative decorating inspiration, not real customer projects. The homepage and service heroes display illustrative captions; the gallery explains the distinction explicitly.
 
 Integrated files are local WebP variants at 480, 960 and 1536 pixels wide, plus an interior social-sharing JPEG. Original PNG intermediates are not needed to host the site. Conversion and resizing were used for web delivery.
 
@@ -21,3 +21,7 @@ Photorealistic editorial interior photograph of a freshly decorated modest high 
 ## Replacement
 
 When real job photos are available, export equivalent sizes, update meaningful alt text and gallery captions, and remove illustrative labels only from images that genuinely show the company's work. Permission should cover the photo and any customer/property information displayed.
+
+## CEO portrait
+
+`assets/images/rashid-shaheen.webp` is the exact user-supplied portrait, integrated without changing the image. It is displayed as Rashid Shaheen, CEO, on Home and About. It is separate from the AI-generated room inspiration.

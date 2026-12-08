@@ -20,7 +20,7 @@ ZIP extract karein. Jis folder ke andar `index.html`, `assets`, `CNAME` aur serv
 - 25 main pages: 6 main, 12 service, 7 service-area pages.
 - Additional privacy information page aur 404 page.
 - Approved dark-green / ivory / gold design, responsive desktop, tablet aur mobile layouts.
-- Floating WhatsApp button, mobile call/WhatsApp bar and click-to-call links.
+- Floating WhatsApp button, homepage-banner Call Us button and click-to-call links. Mobile bottom contact strip removed. CEO photo/details added on Home and About.
 - Quote form: details browser mein prepare hoti hain; customer review karta hai, phir WhatsApp khol kar khud send karta hai. Koi email backend ya database nahi.
 - Original AI-generated illustrative imagery in compressed responsive WebP sizes.
 - Unique titles/descriptions, canonical URLs, share metadata, Organization / Service / WebSite / WebPage / breadcrumb JSON-LD, sitemap and robots.txt.
@@ -28,7 +28,7 @@ ZIP extract karein. Jis folder ke andar `index.html`, `assets`, `CNAME` aur serv
 
 ## Abhi kin details ka intezar hai?
 
-- Verified business email: filhal phone/WhatsApp active contact routes hain. Fake mailbox publish nahi ki gayi.
+- Business email provided by the owner: Rashidshaheen.iop@gmail.com. Added to Contact, footer, CEO section and Organization/contact data. Mailbox delivery has not been independently tested.
 - Asli project photos aur customer reviews: images clearly illustrative hain aur reviews invented nahi hain. Gallery aur reviews par temporary `noindex,follow` hai; sitemap mein 23 main URLs hain. Genuine content add karne ke baad in dono ko indexable karein.
 - Public business address, opening hours, registration/insurance details aur credentials supplied nahi huay, is liye invent nahi kiye gaye.
 - Wallpaper installation page requested structure mein included hai; wording installation ko job assessment par confirm karti hai. Owner se actual installation offering confirm karke content update karein.

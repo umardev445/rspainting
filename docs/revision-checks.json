@@ -1,0 +1,11 @@
+{
+  "photo": "Exact uploaded photo retained; Home and About placement checked",
+  "CEO": "Rashid Shaheen / CEO visible on Home and About",
+  "email": "Supplied email included on Contact, CEO sections and all content-page footers",
+  "mobile_contact_strip": "Removed from every page and stylesheet; obsolete bottom spacing removed",
+  "call_button": "Exactly one home-call button, on the homepage banner only",
+  "floating_whatsapp": "Retained",
+  "reviews": "No invented testimonials or ratings added; genuine feedback pending",
+  "validation": "27 HTML pages, 1948 internal references, JSON-LD and sitemap checks passed",
+  "browser_check": "Baseline browser checks from v1 retained in prior report. This revision was verified with source/asset checks, not a fresh browser session."
+}
